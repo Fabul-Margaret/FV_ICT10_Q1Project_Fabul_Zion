@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITEMS</title>
+</head>
+<body>
+    <script type="py" src="main.py"></script>
+<!--HEADER-->
+    <nav class="navbar navbar-expand-lg" style="background-color: lightpink">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html" style="color: palevioletred; font-weight: 600;"><img src="MAGS.png" width="140px" m></a>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html" style="color: palevioletred; font-weight: 500;">Home</a>
+              </li>   
+            <li class="nav-item">
+                <a class="nav-link" href="index2.html" style="color: palevioletred; font-weight: 500;">Items</a>
+              </li>
+            <li class="nav-item">
+                <a class="nav-link" href="index3.html" style="color: palevioletred; font-weight: 500;">Order Form</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="index4.html" style="color: palevioletred; font-weight: 500;">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <br><br>
+     <div class="container">
+                <h2>Review Available Items</h2>
+
+                <form class="product-form">
+  <table>
+    <thead>
+      <tr>
+        <th>Select</th>
+        <th>Item</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><input type="checkbox" id="it1" name="itm" value="2000"></td>
+        <td><label for="it1">Autumn Tree's eyeshadow palette</label></td>
+        <td>₱2000</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="it2" name="itm" value="999"></td>
+        <td><label for="it2">Summer's Blush palette</label></td>
+        <td>₱999</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="it3" name="itm" value="399"></td>
+        <td><label for="it3">Burnt tree bark liner</label></td>
+        <td>₱399</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="it4" name="itm" value="500"></td>
+        <td><label for="it4">Wet Soil Liquid bronzer 50ml</label></td>
+        <td>₱500</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="it5" name="itm" value="250"></td>
+        <td><label for="it5">Sea Blue Color corrector 20ml</label></td>
+        <td>₱250</td>
+      </tr>
+    </tbody>
+  </table>
+</form>
+
+
+<br><br>
+
+    <h2>Customer Details</h2>
+
+    <!--Simillar to drill 2 used this to declare values-->
+    <form>
+    <label for="name" class="mt-2">Name:</label> 
+    <input type="text" id="name" class="form-control" placeholder="Enter your name"><br>
+
+    <label for="add" class="mt-2">Adress:</label>
+    <input type="text" id="add" class="form-control" placeholder="Enter your adress"><br>
+
+    <label for="phono" class="mt-2">Contact Number:</label>
+    <input type="number" id="phono" class="form-control" placeholder="Enter your contact number"><br>
+    </form>
+<br><br>
+
+    <!--Button to send order-->
+<button id="send" class="btn btn-danger mt-3" py-click="send_order">Send an order</button> 
+<div id="output" class="border rounded p-3 mt-3 bg-light"></div>
+    </div>
+
+    <br><br>
+          <div class="container text-center">
+    <a href="index.html" class="btn btn-primary" style="background-color: palevioletred; border: none; font-weight: 600;">
+    <-Back Home?</a>
+        </div>
+
+<br><br><br>
+
+      <div class="container text-center">
+    <a href="index4.html" class="btn btn-primary" style="background-color: palevioletred; border: none; font-weight: 600;">
+    Wanna contact us?</a>
+        </div>
+
+<br><br><br><br><br><br><br>
+
+        <div class="business-hours-bar">
+        Business Hours: <br>
+         Mon - Fri: 9:00 AM - 11:00 PM | Sat: 10:00 AM - 1:00 AM | Sun: Closed 
+         FOLLOWS PHT (Philippine Time)
+        </div>
+
+<br><br>
+
+<!--FOOTER-->
+<footer>
+    <p>&copy; Zion Fabul 10-Topaz</p>
+    <p>Click <a href="https://docs.google.com/document/d/1cNSVzpyIHxfBlYwhBdeBdS3UvMVYGWlD3TYpB-KPSqQ/edit?tab=t.0">here</a> to view my references</p>
+</footer>   
+
+</body>
+</html>

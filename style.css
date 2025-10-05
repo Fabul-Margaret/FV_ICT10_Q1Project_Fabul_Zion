@@ -1,0 +1,244 @@
+/* My css for the home page will reference styles I formally used to some of my past projects */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+/* WILL AFFECT THE WHOLE WEBSITE */
+a{
+    text-decoration: none !important;
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+    color: palevioletred;
+    font-weight: 700;
+}
+h2{
+    color: pink;
+    text-align: center !important;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.center-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container a.btn {
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.container a.btn:hover {
+    background-color: #ff7f9c; 
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(255, 105, 180, 0.3); 
+}
+
+footer{
+    background-color: lightpink;
+    color: white ; 
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    width: 100%;
+}
+footer a {
+    color: white  ;
+    text-decoration: none  ;
+    font-weight: 600;
+}
+/* will affect index 2 and 3*/
+.product-table {
+    width: 100%;
+    max-width: 800px;     
+    margin: 24px auto;        
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #fff0f5; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 2px solid #e0b0ff; 
+}
+
+/* Table Header */
+.product-table th {
+    background-color: #ff69b4;
+    color: white; 
+    text-align: center;
+    padding: 14px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+/* Table Body Cells */
+.product-table td {
+    background-color: #fff; 
+    color: #6d2177;
+    text-align: left;
+    border-bottom: 1px solid #f3c6f6; 
+    padding: 12px 16px;
+    font-size: 0.95rem;
+}
+/*Did this for effects*/
+.product-table tr:hover td {
+    background-color: #ffe4ec;
+    transition: 0.3s ease;
+}
+.product-form {
+    max-width: 800px;
+    margin: 24px auto;
+    background: #fff0f5; 
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 2px solid #e0b0ff;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+.product-form table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.product-form th {
+    background-color: #ff69b4;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+.product-form td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f3c6f6;
+    color: #6d2177;
+    font-size: 0.95rem;
+}
+.product-form tr:hover td {
+    background-color: #ffe4ec;
+    transition: 0.3s ease;
+}
+.product-form input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 8px;
+    accent-color: #ff69b4; 
+}
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border: 2px solid #e0b0ff; 
+    font-family: 'Poppins', sans-serif;
+}
+form label {
+    font-weight: 500;
+    color: #6d2177; 
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Input Fields */
+form input[type="text"],
+form input[type="number"] {
+    width: 100%;
+    padding: 10px 14px;
+
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+form input[type="text"]:focus,
+form input[type="number"]:focus {
+    border-color: #ff69b4; 
+    box-shadow: 0 0 6px rgba(255,105,180,0.4);
+}
+
+/* Button */
+#send {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #ff69b4, #e75480); 
+    border: none;
+    color: white;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+#send:hover {
+    background: linear-gradient(135deg, #e75480, #c71585);
+    box-shadow: 0 4px 12px rgba(199,21,133,0.4);
+    transform: scale(1.02);
+}
+#output {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 16px;
+    background: #ffe4ec;
+    border: 2px solid #e0b0ff;
+    border-radius: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    color: #6d2177;
+    white-space: pre-line; /*keeps formatting from Python f-string, used this as a substitue since my f s-strings wouldn't format properly*/
+}
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.contact-card {
+    background-color: #ffe4ec; 
+    border-radius: 16px;
+    padding: 24px;
+    width: 250px;
+    margin: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(255,105,180,0.3);
+}
+
+.contact-card h3 {
+    color: #6d2177;
+    margin-bottom: 12px;
+}
+.contact-card p {
+    color: #6d2177;
+    font-size: 0.95rem;
+}
+.business-hours-bar {
+    display: block;
+    max-width: 600px;
+    margin: 20px auto; 
+    padding: 8px 16px; 
+    background-color: #ffe4ec; 
+    border-radius: 24px; 
+    text-align: center;
+    font-weight: 500;
+    color: #6d2177; 
+    font-size: 0.95rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.business-hours-bar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255,105,180,0.2);
+}
